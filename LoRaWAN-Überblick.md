@@ -1,13 +1,13 @@
-# LoRaWAN Definition
+## LoRaWAN Definition
 
-# Architektur
+## Architektur
 
-# Protokoll
+## Protokoll
 
-# LoRa Geräte
+## LoRa Geräte
 
-# LoRa Gateway
+## LoRa Gateway
 
-# Network Server
+## Network Server
 
-# Application Server
+## Application Server
